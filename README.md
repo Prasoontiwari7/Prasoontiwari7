@@ -111,5 +111,5 @@ const prasoon = {
 </p>
 
 <div align="center">
-  <img src="./assets/hero-banner.jpg" alt="Footer Divider" width="100%" height="26" />
+  <img src="./assets/footer-strip.jpg" alt="Footer Divider" width="100%" />
 </div>
