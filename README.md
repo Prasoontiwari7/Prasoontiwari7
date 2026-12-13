@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/prasoon-tiwari-20a99b329">
     <img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
-  <a href="mailto:prasoon241b187@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=prasoon241b187@gmail.com">
     <img src="https://img.shields.io/badge/GMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
   <a href="https://minor1-pearl.vercel.app">
@@ -38,7 +38,7 @@ I’m a third-year **B.Tech Computer Science Engineering** student at **Jaypee U
 
 </td>
     <td width="42%" align="center" valign="middle">
-      <img src="./assets/about-coder.jpg" alt="Late Night Coding Aesthetic" width="320" />
+      <img src="./assets/lock-in.jpg" alt="Lock in. Focus. Plan. Execute." width="340" />
     </td>
   </tr>
 </table>
@@ -102,5 +102,5 @@ I’m a third-year **B.Tech Computer Science Engineering** student at **Jaypee U
 </div>
 
 <p align="center">
-  <sub><strong>Data Scientist Intern @ Shyara Tech</strong> (Jan–Jun 2026) · <strong>B.Tech CSE @ JUET</strong> (CGPA 8.5/10) · <a href="mailto:prasoon241b187@gmail.com">prasoon241b187@gmail.com</a> · <a href="https://www.linkedin.com/in/prasoon-tiwari-20a99b329">LinkedIn</a></sub>
+  <sub><strong>Data Scientist Intern @ Shyara Tech</strong> (Jan–Jun 2026) · <strong>B.Tech CSE @ JUET</strong> (CGPA 8.5/10) · <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=prasoon241b187@gmail.com">prasoon241b187@gmail.com</a> · <a href="https://www.linkedin.com/in/prasoon-tiwari-20a99b329">LinkedIn</a></sub>
 </p>
