@@ -89,10 +89,10 @@ I’m a third-year **B.Tech Computer Science Engineering** student at **Jaypee U
 
 | Project | Highlights | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🎬 Video Editor** | FFmpeg-powered cinematic video generator rendering animated text overlays on MP4 templates via Vercel Serverless APIs. | `TypeScript` `Node.js` `FFmpeg` `Vercel` | [Live](https://shyaratemplate-code.vercel.app) · [Repo](https://github.com/Prasoontiwari7/shyaratemplate-code-) |
 | **🎓 exam.co** | Full-stack online exam & proctoring platform with server-side grading, CSV/PDF exports, token auth, **Socket.IO** & **WebRTC**. | `React` `TypeScript` `Node.js` `Firebase` | [Live](https://proc-torly-r4vl.vercel.app) |
 | **🌐 Portfolio** | Responsive personal developer portfolio showcasing projects, skills, and experience. | `React` `TypeScript` `Tailwind` `shadcn/ui` | [Live](https://prasoon-portfolio-drab.vercel.app) · [Repo](https://github.com/Prasoontiwari7/Prasoon-Portfolio) |
 | **🛡️ GoSecure** | Smart tourist safety monitoring UI with Supabase auth, dashboard views, and interactive 3D backdrop. | `React` `TypeScript` `Supabase` | [Repo](https://github.com/Prasoontiwari7/GoSecure) |
+| **🎬 Video Editor** | FFmpeg-powered cinematic video generator rendering animated text overlays on MP4 templates via Vercel Serverless APIs. | `TypeScript` `Node.js` `FFmpeg` `Vercel` | [Live](https://shyaratemplate-code.vercel.app) · [Repo](https://github.com/Prasoontiwari7/shyaratemplate-code-) |
 | **📊 Insight3** | Auto-clusters raw merchant spend via **TF-IDF + K-Means & DBSCAN**, picks the best score, and serves chart JSON with Swagger & Jest. | `Node.js` `MongoDB` `ML` `Docker` | [Repo](https://github.com/Prasoontiwari7/Insight3-IMPLEMENTATION) |
 
 ---
