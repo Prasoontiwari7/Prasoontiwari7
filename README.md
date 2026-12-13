@@ -19,31 +19,31 @@
 
 ---
 
-### `>_` Hey there, I'm Prasoon Tiwari 👋
+### 👋 Hey there, I'm Prasoon Tiwari
 
 <table>
   <tr>
-    <td width="60%" valign="top">
+    <td width="58%" valign="top">
 
 ```ts
 const prasoon = {
-  role: "Software Developer · NLP & ML · Full-Stack",
-  education: "B.Tech CSE @ JUET (2024–2028) · CGPA 8.5/10",
-  experience: "Data Scientist Intern @ Shyara Tech Solutions",
+  role: "Software Dev · NLP & ML · Full-Stack",
+  edu: "B.Tech CSE @ JUET · CGPA 8.5/10",
+  intern: "Data Scientist @ Shyara Tech",
   building: [
-    "FinTrack — MuRIL Hinglish NLP + WhatsApp Bot",
-    "Insight3 — TF-IDF + K-Means/DBSCAN Clustering",
-    "exam.co — Real-Time Socket.IO & WebRTC Proctoring"
+    "FinTrack (MuRIL + FastAPI + Twilio)",
+    "Insight3 (TF-IDF + K-Means/DBSCAN)",
+    "exam.co (React + Socket.IO + WebRTC)"
   ],
-  openTo: "SWE · ML/NLP · Data Science Internships"
+  openTo: "SWE · ML/NLP · DS Internships"
 };
 ```
 
-> Third-year Computer Science student focused on shipping practical **NLP microservices** and **full-stack TypeScript/MERN products**—from fine-tuning `google/muril-base-cased` to building production APIs and analytics dashboards.
+> 3rd-year CSE student shipping **NLP microservices** and **full-stack TypeScript/MERN apps**—from fine-tuning `google/muril-base-cased` to building production APIs & dashboards.
 
 </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="./assets/about-coder.jpg" alt="Late Night Coding Aesthetic" width="100%" />
+    <td width="42%" align="center" valign="middle">
+      <img src="./assets/about-coder.jpg" alt="Late Night Coding Aesthetic" width="320" />
     </td>
   </tr>
 </table>
