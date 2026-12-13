@@ -97,10 +97,10 @@ I’m a third-year **B.Tech Computer Science Engineering** student at **Jaypee U
 
 ---
 
-### 📊 GitHub Streak
+<div align="center">
+  <img src="./assets/credentials-card.svg" alt="Experience, Education & Credentials" width="100%" />
+</div>
 
 <p align="center">
-  <a href="https://github.com/Prasoontiwari7">
-    <img src="https://streak-stats.demolab.com?user=Prasoontiwari7&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=34D399&currStreakLabel=7DD3FC" alt="GitHub Streak" />
-  </a>
+  <sub>Open to Software Engineering, ML/NLP &amp; Data Science Internships · <a href="mailto:prasoon241b187@gmail.com">prasoon241b187@gmail.com</a> · <a href="https://www.linkedin.com/in/prasoon-tiwari-20a99b329">LinkedIn</a></sub>
 </p>
