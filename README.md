@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="./assets/hero-banner.jpg" alt="Prasoon Tiwari — Cosmic Aurora Header" width="100%" />
+  <a href="https://prasoon-portfolio-drab.vercel.app">
+    <img src="./assets/portfolio-hero.jpg" alt="Prasoon Tiwari — Live Portfolio Website" width="100%" />
+  </a>
 </div>
 
 <p align="center">
@@ -102,7 +104,3 @@ I’m a third-year **B.Tech Computer Science Engineering** student at **Jaypee U
     <img src="https://streak-stats.demolab.com?user=Prasoontiwari7&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=34D399&currStreakLabel=7DD3FC" alt="GitHub Streak" />
   </a>
 </p>
-
-<div align="center">
-  <img src="./assets/footer-strip.jpg" alt="Footer Divider" width="100%" />
-</div>
