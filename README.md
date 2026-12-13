@@ -47,6 +47,10 @@ I’m **Prasoon Tiwari**, a third-year **B.Tech Computer Science Engineering** s
       <p>
         <code>Python</code> <code>PyTorch</code> <code>MuRIL</code> <code>FastAPI</code> <code>Node.js</code> <code>MongoDB</code> <code>Twilio</code>
       </p>
+      <p>
+        <a href="https://minor1-pearl.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-minor1--pearl.vercel.app-10B981?style=flat-square&logo=vercel&logoColor=white" alt="FinTrack Live Demo" /></a>
+        <a href="https://github.com/Prasoontiwari7/fintrack"><img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="FinTrack Repository" /></a>
+      </p>
     </td>
   </tr>
 </table>
