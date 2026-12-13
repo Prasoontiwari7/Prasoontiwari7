@@ -25,21 +25,14 @@
   <tr>
     <td width="58%" valign="top">
 
-```ts
-const prasoon = {
-  role: "Software Dev · NLP & ML · Full-Stack",
-  edu: "B.Tech CSE @ JUET · CGPA 8.5/10",
-  intern: "Data Scientist @ Shyara Tech",
-  building: [
-    "FinTrack (MuRIL + FastAPI + Twilio)",
-    "Insight3 (TF-IDF + K-Means/DBSCAN)",
-    "exam.co (React + Socket.IO + WebRTC)"
-  ],
-  openTo: "SWE · ML/NLP · DS Internships"
-};
-```
+**Software Developer · NLP & Machine Learning · Full-Stack**
 
-> 3rd-year CSE student shipping **NLP microservices** and **full-stack TypeScript/MERN apps**—from fine-tuning `google/muril-base-cased` to building production APIs & dashboards.
+I’m a third-year **B.Tech Computer Science Engineering** student at **Jaypee University of Engineering and Technology (JUET)** (`CGPA 8.5/10`), focused on building practical **NLP microservices** and **full-stack TypeScript/MERN applications**.
+
+- 💼 **Data Scientist Intern** at **Shyara Tech Solutions** *(Jan 2026 – Jun 2026)*
+- 🤖 **Building:** Fine-tuned `google/muril-base-cased` NLP pipelines, FastAPI inference APIs, and scalable web apps
+- 🎓 **Education:** B.Tech CSE (`2024 – 2028`), Jhansi, India
+- 🎯 **Open to:** SWE, ML/NLP & Data Science Internships
 
 </td>
     <td width="42%" align="center" valign="middle">
