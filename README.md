@@ -98,9 +98,9 @@ I’m a third-year **B.Tech Computer Science Engineering** student at **Jaypee U
 ---
 
 <div align="center">
-  <img src="./assets/credentials-card.svg" alt="Experience, Education & Credentials" width="100%" />
+  <img src="./assets/no-excuses.jpg" alt="No Excuses. Just Execution." width="85%" />
 </div>
 
 <p align="center">
-  <sub>Open to Software Engineering, ML/NLP &amp; Data Science Internships · <a href="mailto:prasoon241b187@gmail.com">prasoon241b187@gmail.com</a> · <a href="https://www.linkedin.com/in/prasoon-tiwari-20a99b329">LinkedIn</a></sub>
+  <sub><strong>Data Scientist Intern @ Shyara Tech</strong> (Jan–Jun 2026) · <strong>B.Tech CSE @ JUET</strong> (CGPA 8.5/10) · <a href="mailto:prasoon241b187@gmail.com">prasoon241b187@gmail.com</a> · <a href="https://www.linkedin.com/in/prasoon-tiwari-20a99b329">LinkedIn</a></sub>
 </p>
